@@ -1,6 +1,6 @@
 cask "sakina" do
-  version "0.1.0"
-  sha256 "8673fba4ac2fe2a063f890cdbe0796b3bbd0d61cb654accf2a8caf0c9680d723"
+  version "0.1.1"
+  sha256 "4e016356850200c21e1995113148d3a35d74d6b51049ec10ce42b7d553573343"
 
   url "https://github.com/obadasemary/sakina/releases/download/v#{version}/Sakina.dmg"
   name "Sakina"
