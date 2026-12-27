@@ -1,6 +1,6 @@
 # Homebrew tap for Sakina
 
-Installs [Sakina](https://github.com/obadasemary/sakina), a free macOS app that puts prayer times, the adhan, adhkar and music controls in the MacBook notch. It needs macOS 14 or later.
+Installs [Sakina](https://github.com/obadasemary/Sakina), a free macOS app that puts prayer times, the adhan, adhkar and music controls in the MacBook notch. It needs macOS 14 or later.
 
 ```bash
 brew install --cask obadasemary/sakina/sakina
